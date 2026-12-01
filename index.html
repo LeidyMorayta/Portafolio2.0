@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leidy Morayta · Full Stack</title>
+  <meta name="description" content="Portafolio de Leidy Miriam Morayta Pérez, estudiante de Ingeniería en Tecnologías de Software y desarrolladora Full Stack en Campeche, México. Proyectos, eventos y habilidades.">
+  <meta name="theme-color" content="#110c0e">
+  <meta property="og:title" content="Leidy Morayta · Full Stack">
+  <meta property="og:description" content="Proyectos, eventos y habilidades de Leidy Miriam Morayta Pérez.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23110c0e'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23b94fb5' stroke-width='3'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' fill='%23d9bf8c' font-family='serif' font-weight='bold'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&family=Grenze+Gotisch:wght@600;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#proyectos">Saltar al contenido</a>
+  <div class="fx-noise" aria-hidden="true"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio"><span>L</span>M</a>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#inicio"><i>01</i>Inicio</a>
+        <a href="#proyectos"><i>02</i>Proyectos</a>
+        <a href="#sobre-mi"><i>03</i>Sobre mí</a>
+        <a href="#skills"><i>04</i>Skills</a>
+        <a href="#formacion"><i>05</i>Formación</a>
+        <a href="#eventos"><i>06</i>Eventos</a>
+        <a href="#contacto"><i>07</i>Contacto</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero">
+      <div class="floor" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="boot" id="boot" aria-hidden="true"></p>
+          <h1 class="name glitch" data-text="Leidy Miriam&#10;Morayta Pérez">Leidy Miriam<br>Morayta Pérez</h1>
+          <p class="role"><span>Full Stack</span><b>◆</b><span>Ing. en Tecnologías de Software</span><b>◆</b><span>Campeche, MX</span></p>
+          <blockquote class="quote" id="quote"></blockquote>
+          <div class="cta">
+            <a class="btn btn-primary" href="#proyectos"><span>Ver proyectos</span></a>
+            <a class="btn btn-ghost" href="#contacto"><span>Contacto</span></a>
+            <a class="btn btn-ghost" id="cv-btn" href="#" hidden download><span>Descargar CV ↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art" id="art">
+          <svg class="rose" viewBox="-200 -200 400 400" role="img" aria-label="Ilustración: un rosetón gótico convertido en interfaz futurista">
+            <defs>
+              <radialGradient id="g-glow"><stop offset="0" stop-color="#b94fb5" stop-opacity=".5"/><stop offset=".6" stop-color="#762573" stop-opacity=".12"/><stop offset="1" stop-color="#762573" stop-opacity="0"/></radialGradient>
+              <linearGradient id="g-line" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9bf8c"/><stop offset=".5" stop-color="#b94fb5"/><stop offset="1" stop-color="#8a63e0"/></linearGradient>
+              <path id="ring-path" d="M0,-176 A176,176 0 1,1 0,176 A176,176 0 1,1 0,-176"/>
+            </defs>
+            <circle r="198" fill="url(#g-glow)"/>
+            <g class="spin spin-a">
+              <circle r="190" fill="none" stroke="#a994a9" stroke-opacity=".5" stroke-width="6" stroke-dasharray="1 9.9"/>
+              <text class="ring-text"><textPath href="#ring-path" textLength="1090" lengthAdjust="spacing">FULL STACK ✦ DOCUMENTACIÓN ✦ CURIOSIDAD ✦ CAMPECHE ✦ LIDERAZGO ✦ CÓDIGO ✦ IMPACTO ✦ EQUIPO ✦ </textPath></text>
+            </g>
+            <g class="spin spin-b">
+              <circle r="158" fill="none" stroke="url(#g-line)" stroke-width="1" stroke-dasharray="4 6" opacity=".7"/>
+              <circle cx="0" cy="-158" r="4" fill="#d9bf8c"/>
+              <circle cx="137" cy="79" r="3" fill="#b94fb5"/>
+              <circle cx="-137" cy="79" r="3" fill="#8a63e0"/>
+            </g>
+            <g id="petals" fill="none" stroke="url(#g-line)" stroke-width="1.2"></g>
+            <circle r="52" fill="#110c0e" stroke="url(#g-line)" stroke-width="1.5"/>
+            <circle class="core-ring" r="44" fill="none" stroke="#b94fb5" stroke-opacity=".5" stroke-dasharray="2 4"/>
+            <text class="monogram" y="16" text-anchor="middle">LM</text>
+          </svg>
+          <span class="hud hud-a">LAT 19.85° N<br>LON 90.52° W</span>
+          <span class="hud hud-b" id="readout" aria-live="polite"><i class="dot"></i> Toca un pétalo · arrastra para girar</span>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="stats" id="stats"></ul>
+      </div>
+      <a class="scroll-cue" href="#proyectos" aria-label="Bajar a proyectos"><span></span></a>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="idx">02</span>
+          <div><h2>Proyectos</h2><p class="sub">// lo que he construido</p></div>
+          <span class="rule"></span>
+        </header>
+        <div class="projects" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="idx">03</span>
+          <div><h2>Sobre mí</h2><p class="sub">// quién está detrás del código</p></div>
+          <span class="rule"></span>
+        </header>
+        <div class="about">
+          <figure class="portrait reveal">
+            <div class="arch arch-portrait"><div class="arch-fill ph" id="portrait"><span class="ph-label">TU FOTO<br><small>aquí</small></span></div></div>
+            <figcaption>Leidy Miriam · Campeche, MX</figcaption>
+          </figure>
+          <div class="about-text reveal" id="bio"></div>
+        </div>
+        <h3 class="mini-title reveal">Habilidades blandas <span>// con evidencia</span></h3>
+        <div class="soft" id="soft"></div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="idx">04</span>
+          <div><h2>Skills</h2><p class="sub">// herramientas del oficio</p></div>
+          <span class="rule"></span>
+        </header>
+        <div class="skills-grid">
+          <div>
+            <h3 class="mini-title reveal">Lenguajes</h3>
+            <div class="langs" id="langs"></div>
+          </div>
+          <div>
+            <h3 class="mini-title reveal">Idiomas</h3>
+            <div class="spoken" id="spoken"></div>
+            <h3 class="mini-title reveal">Fortalezas</h3>
+            <ul class="chips reveal" id="strengths">
+              <li>Documentación técnica</li><li>Trabajo en equipo</li><li>Liderazgo</li><li>Comunicación</li><li>Empatía</li><li>Creatividad</li><li>Resolución de problemas</li><li>Aprendizaje continuo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMACIÓN ============ -->
+    <section id="formacion" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="idx">05</span>
+          <div><h2>Formación</h2><p class="sub">// títulos y certificaciones</p></div>
+          <span class="rule"></span>
+        </header>
+        <div class="creds" id="creds"></div>
+      </div>
+    </section>
+
+    <!-- ============ EVENTOS ============ -->
+    <section id="eventos" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="idx">06</span>
+          <div><h2>Eventos y logros</h2><p class="sub">// competencias, liderazgo y comunidad</p></div>
+          <span class="rule"></span>
+        </header>
+        <div class="timelines">
+          <div>
+            <h3 class="mini-title reveal">Competencias y eventos</h3>
+            <ol class="tl" id="events"></ol>
+          </div>
+          <div>
+            <h3 class="mini-title reveal">Liderazgo y comunidad</h3>
+            <ol class="tl" id="leadership"></ol>
+          </div>
+        </div>
+
+        <h3 class="mini-title reveal moments-title">Momentos <span>// toca una foto para verla completa</span></h3>
+        <div class="moments" id="moments"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section contact">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="idx">07</span>
+          <div><h2>Contacto</h2><p class="sub">// abramos un canal</p></div>
+          <span class="rule"></span>
+        </header>
+        <div class="portal reveal">
+          <div class="arch arch-portal" aria-hidden="true"><div class="arch-fill"></div></div>
+          <div class="portal-body">
+            <p class="portal-title">¿Construimos algo extraordinario?</p>
+            <p class="portal-text">Cuéntame tu idea, un reto o una oportunidad. Con gusto respondo.</p>
+            <a class="btn btn-primary" id="mail-btn" href="#"><span></span></a>
+            <ul class="socials" id="socials"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© 2026 Leidy Miriam Morayta Pérez · Hecho en Campeche, México</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Foto ampliada">
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-close" id="lb-close" aria-label="Cerrar">✕</button>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
