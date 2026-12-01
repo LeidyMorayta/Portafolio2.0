@@ -294,7 +294,6 @@ const SITE = {
   links: [
     { label: "GitHub personal", handle: "LeidyMorayta", url: "https://github.com/LeidyMorayta" },
     { label: "GitHub escolar", handle: "LeidyMiriam", url: "https://github.com/LeidyMiriam" },
-    // TODO: reemplazar por tu URL real de LinkedIn (https://www.linkedin.com/in/tu-usuario)
-    { label: "LinkedIn", handle: "Leidy Morayta", url: "https://www.linkedin.com/search/results/all/?keywords=Leidy%20Morayta" },
+    { label: "LinkedIn", handle: "Leidy Morayta", url: "https://www.linkedin.com/in/leidy-morayta-789507408/" },
   ],
 };
