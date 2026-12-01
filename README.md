@@ -22,8 +22,6 @@ Abre http://127.0.0.1:5173
 
 ## Pendientes para completar
 
-- [ ] **LinkedIn**: ahora apunta a una búsqueda. Pon tu URL real (`linkedin.com/in/...`) en `links` de `data.js`.
-- [ ] **GitHub personal**: se asumió `github.com/LeidyMorayta`. Confírmalo.
 - [ ] Foto personal: reemplaza el espacio "TU FOTO" en `index.html` (sección Sobre mí).
 - [ ] CV en PDF: guárdalo en `assets/` y en `data.js` pon `cv: "assets/CV_Leidy_Morayta.pdf"`.
 - [ ] Revisar los niveles de `languages` (1 a 10).
