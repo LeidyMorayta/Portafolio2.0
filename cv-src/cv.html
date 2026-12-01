@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV · Leidy Miriam Morayta Pérez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  :root { --ink: #231a22; --muted: #5d4e5c; --violet: #762573; --violet-hi: #b94fb5; --gold: #d9bf8c; --side: #1a1214; }
+  html, body { width: 210mm; height: 297mm; }
+  body { font-family: 'Space Grotesk', sans-serif; font-size: 9.3pt; line-height: 1.45; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+  .page { display: grid; grid-template-columns: 62mm 1fr; width: 210mm; height: 297mm; overflow: hidden; }
+
+  /* ---- Barra lateral ---- */
+  .side { background: radial-gradient(120% 60% at 100% 0%, #3a1238 0%, transparent 60%), var(--side); color: #ece2ea; padding: 12mm 7mm 8mm; display: flex; flex-direction: column; gap: 5.2mm; }
+  .photo { width: 36mm; height: 44mm; margin: 0 auto; background: #333 url('../assets/leidy.webp') center 10% / cover; border: 0.4mm solid var(--violet-hi);
+    clip-path: polygon(0 100%, 0 42%, 2.5% 31.2%, 5% 26.9%, 10% 20.9%, 20% 12.9%, 30% 7.4%, 40% 3.2%, 50% 0, 60% 3.2%, 70% 7.4%, 80% 12.9%, 90% 20.9%, 95% 26.9%, 97.5% 31.2%, 100% 42%, 100% 100%); }
+  .side h3 { font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 7pt; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); padding-bottom: 1.4mm; margin-bottom: 2mm; border-bottom: 0.25mm solid rgba(185,79,181,.5); }
+  .side ul { list-style: none; }
+  .side li { margin-bottom: 1.3mm; }
+  .contact li { word-break: break-all; font-size: 8pt; }
+  .contact b { display: block; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 6.2pt; letter-spacing: .14em; text-transform: uppercase; color: #a994a9; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+  .chips li { margin: 0; padding: .5mm 2mm; border: 0.25mm solid rgba(185,79,181,.7); font-size: 7.6pt; }
+  .lang b { font-weight: 600; }
+  .lang span { color: var(--gold); font-size: 7.6pt; }
+
+  /* ---- Columna principal ---- */
+  .main { padding: 11mm 10mm 8mm 9mm; display: flex; flex-direction: column; }
+  h1 { font-family: 'Grenze Gotisch', serif; font-weight: 700; font-size: 27pt; line-height: 1; color: var(--violet); letter-spacing: .01em; }
+  .role { margin-top: 1.6mm; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 7.4pt; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .role i { color: var(--violet-hi); font-style: normal; margin: 0 1.2mm; }
+  .about { margin-top: 3.2mm; padding-left: 3mm; border-left: 0.6mm solid var(--violet-hi); color: #3a2e39; }
+  h2 { margin: 4.6mm 0 2mm; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 7.4pt; letter-spacing: .2em; text-transform: uppercase; color: var(--violet); display: flex; align-items: center; gap: 2mm; }
+  h2::after { content: ""; flex: 1; height: 0.25mm; background: linear-gradient(90deg, var(--violet-hi), transparent); }
+  .item { margin-bottom: 2.3mm; break-inside: avoid; }
+  .item .top { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .item h4 { font-weight: 700; font-size: 9pt; }
+  .item .tag { font-family: 'JetBrains Mono', monospace; font-size: 6.6pt; letter-spacing: .08em; text-transform: uppercase; color: var(--violet); white-space: nowrap; }
+  .item .sub { color: var(--muted); font-size: 8pt; }
+  .item p { color: #3a2e39; }
+  .item a { color: var(--violet); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 7mm; }
+  .bul { list-style: none; }
+  .bul li { position: relative; padding-left: 3.2mm; margin-bottom: 1.3mm; }
+  .bul li::before { content: "◆"; position: absolute; left: 0; top: .2mm; font-size: 5pt; color: var(--violet-hi); }
+  .bul b { font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <aside class="side">
+    <div class="photo" role="img" aria-label="Foto de Leidy Miriam Morayta Pérez"></div>
+
+    <section>
+      <h3>Contacto</h3>
+      <ul class="contact">
+        <li><b>Correo</b><a href="mailto:leidymorayta15@gmail.com">leidymorayta15@gmail.com</a></li>
+        <li><b>GitHub</b><a href="https://github.com/LeidyMorayta">github.com/LeidyMorayta</a></li>
+        <li><b>GitHub escolar</b><a href="https://github.com/LeidyMiriam">github.com/LeidyMiriam</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/search/results/all/?keywords=Leidy%20Morayta">Leidy Morayta</a></li>
+        <li><b>Ubicación</b>Campeche, México</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Lenguajes</h3>
+      <ul class="chips">
+        <li>Java</li><li>Python</li><li>C++</li><li>SQL</li><li>JavaScript</li><li>Dart</li><li>HTML</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Idiomas</h3>
+      <ul>
+        <li class="lang"><b>Español</b> · <span>Nativo</span></li>
+        <li class="lang"><b>Inglés</b> · <span>Intermedio</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Fortalezas</h3>
+      <ul class="chips">
+        <li>Documentación técnica</li><li>Trabajo en equipo</li><li>Liderazgo</li><li>Comunicación</li><li>Empatía</li><li>Creatividad</li><li>Aprendizaje continuo</li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main">
+    <h1>Leidy Miriam Morayta Pérez</h1>
+    <p class="role">Full Stack <i>◆</i> Ing. en Tecnologías de Software</p>
+
+    <p class="about">Estudiante de Ingeniería en Tecnologías de Software, curiosa, creativa y apasionada por aprender. Me gustan los retos, trabajar en equipo y convertir ideas en proyectos con impacto positivo. Además de desarrollar, me encargo de que cada proyecto quede bien documentado.</p>
+
+    <h2>Formación</h2>
+    <div class="item">
+      <div class="top"><h4>Ingeniería en Tecnologías de Software</h4><span class="tag">En curso</span></div>
+      <p class="sub">Universidad Autónoma de Campeche · 5 semestres como alumna destacada</p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>Técnico en Administración de Recursos Humanos</h4><span class="tag">Cédula 15535351</span></div>
+      <p class="sub">Título técnico con cédula profesional</p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>CCNA · Redes</h4><span class="tag">Cisco</span></div>
+      <p class="sub">Certificado de Cisco</p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>Uso de la inteligencia artificial</h4><span class="tag">Santander Academy</span></div>
+      <p class="sub">Certificado</p>
+    </div>
+
+    <h2>Proyectos</h2>
+    <div class="item">
+      <div class="top"><h4>Oncolab</h4><span class="tag">Plata · Infomatrix 2026</span></div>
+      <p>Simulador de crecimiento de tumores cancerígenos con ecuaciones diferenciales, para mejorar el aprendizaje de estudiantes de medicina. <b>Desarrolladora y encargada de documentación técnica.</b> <a href="https://oncolab.vercel.app/">oncolab.vercel.app</a></p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>Scarlett Kiss</h4><span class="tag">1.er lugar</span></div>
+      <p>Videojuego 2D en Greenfoot: novela visual con juegos de plataformas y arte hecho a mano. <b>Líder y desarrolladora principal.</b></p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>Neek'</h4><span class="tag">NASA Space Apps 2026</span></div>
+      <p>Administrador de cultivos que ayuda a decidir la rotación según clima, suelo y necesidades de la región. <b>Desarrolladora, equipo de desarrollo.</b> <a href="https://neek-integrado.onrender.com/">neek-integrado.onrender.com</a></p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>BochiX</h4><span class="tag">Android y PC</span></div>
+      <p>Reproductor de música para jams locales: intercambio de música, letras por API y administración de la biblioteca del dispositivo. Proyecto de Programación Avanzada.</p>
+    </div>
+    <div class="item">
+      <div class="top"><h4>GeoTrack</h4><span class="tag">En desarrollo</span></div>
+      <p>App de monitoreo de vehículos de renta para administrar varios vehículos y sus parámetros básicos. <b>Desarrolladora, equipo de desarrollo.</b></p>
+    </div>
+
+    <div class="two">
+      <div>
+        <h2>Eventos y logros</h2>
+        <ul class="bul">
+          <li><b>Infomatrix 2026</b> · Plata; clasificada al nacional en Oaxaca 2027</li>
+          <li><b>NASA Space Apps 2026</b></li>
+          <li><b>Talent Land 2026</b></li>
+          <li><b>1.er lugar</b> en concurso de videojuegos (Greenfoot)</li>
+          <li><b>Concurso de rover de NASA</b> · equipo, en curso</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Liderazgo y comunidad</h2>
+        <ul class="bul">
+          <li><b>Consejo Técnico</b> de la facultad · representante de mi carrera</li>
+          <li><b>Instructora</b> en Tecnolochicas</li>
+          <li><b>Presidenta</b> del capítulo estudiantil IEEE (próximamente)</li>
+          <li><b>Alumna destacada</b> · 5 semestres</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
